@@ -49,10 +49,36 @@ footer::before{content:"";display:none}
 .social-card p{font-size:.9rem;color:var(--muted)}
 .social-link{display:inline-block;background:rgba(37,135,247,.12);color:#83c1ff;padding:9px 12px;border-radius:9px;text-decoration:none;margin-top:14px;transition:background .2s;border:1px solid rgba(37,135,247,.2);font-size:.9rem}
 .social-link:hover{background:rgba(37,135,247,.22);color:#b5d9ff;border-color:rgba(37,135,247,.4);text-shadow:none}
+.story-cta{display:inline-flex;align-items:center;gap:10px;margin-top:12px;padding:12px 18px;border:1px solid rgba(69,197,232,.4);border-radius:12px;color:#c5eaff;text-decoration:none;background:linear-gradient(110deg,rgba(37,135,247,.16),rgba(69,197,232,.08));font-weight:650;transition:.2s}
+.story-cta:hover{transform:translateY(-2px);border-color:var(--cyan);background:rgba(37,135,247,.22)}
+.story-section{margin:28px 0;padding:clamp(22px,3vw,38px);border:1px solid var(--line);border-radius:20px;background:linear-gradient(145deg,rgba(15,35,54,.88),rgba(10,24,39,.88))}
+.section-kicker{color:var(--cyan);font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700;margin-bottom:8px}
+.story-section h2,.donation-section h2{font-size:clamp(1.5rem,3vw,2.1rem);margin-bottom:12px}
+.story-lead{max-width:950px;color:#d4e0ed;font-size:1.04rem;line-height:1.8}
+.values-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:24px}
+.value-card{padding:18px;border:1px solid var(--line);border-radius:14px;background:rgba(6,18,31,.55)}
+.value-card h3{font-size:1rem;margin-bottom:7px;color:#eaf5ff}
+.value-card p{font-size:.9rem;color:var(--muted);line-height:1.65}
+.product-story{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:22px}
+.product-story article{padding:16px 18px;border-left:2px solid rgba(69,197,232,.65);background:rgba(5,16,28,.38);border-radius:0 12px 12px 0}
+.product-story h3{font-size:1rem;margin-bottom:4px}
+.product-story p{font-size:.88rem;color:var(--muted);line-height:1.6}
+.donation-section{margin:28px 0;padding:clamp(22px,3vw,38px);border:1px solid rgba(69,197,232,.26);border-radius:20px;background:radial-gradient(ellipse at 100% 0%,rgba(37,135,247,.17),transparent 45%),linear-gradient(145deg,rgba(15,35,54,.94),rgba(8,21,35,.96))}
+.donation-section p{color:var(--muted);max-width:850px;line-height:1.75}
+.donation-goal{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0}
+.goal-chip{padding:8px 12px;border:1px solid var(--line);border-radius:999px;background:rgba(5,16,28,.5);font-size:.88rem;color:#d7e8f8}
+.donation-details{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:20px;padding:16px;background:rgba(4,14,25,.5);border:1px solid var(--line);border-radius:14px}
+.donation-details strong{display:block;color:var(--text)}
+.donation-details small{color:var(--muted)}
+.sbp-number{font-size:1.2rem;letter-spacing:.04em;font-weight:750;color:#fff}
+.copy-sbp{border:0;border-radius:10px;background:var(--blue);color:white;padding:11px 16px;font-weight:700;cursor:pointer}
+.copy-sbp:hover{background:#1673df}
+.copy-status{min-height:1.4em;color:#8fd7b4;font-size:.88rem;margin-top:8px}
+.donation-note{font-size:.82rem;margin-top:12px;color:#879bb0!important}
 .copyright{text-align:center;padding-top:20px;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted)}
 .mobile-menu-btn{display:none}
-@media(max-width:900px){.services-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.social-section{grid-template-columns:1fr}.container{padding:22px}.service-card{min-height:245px;padding:20px}.service-icon{width:72px;height:72px}}
-@media(max-width:560px){body{padding:10px}.container{padding:14px;border-radius:18px}.header{align-items:flex-start;gap:6px;margin-bottom:16px;padding-bottom:14px}.logo img{width:clamp(210px,78vw,340px)}.tagline{font-size:.78rem}.services-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:18px 0}.service-card{min-height:190px;padding:14px;border-radius:16px}.service-icon{width:58px;height:58px;margin-bottom:10px;border-radius:12px}.service-title{font-size:1rem;line-height:1.35}.service-desc{font-size:.78rem;line-height:1.4;margin-bottom:12px}.service-btn{min-width:0;width:100%;padding:8px 10px;font-size:.78rem;border-radius:9px}.description{margin:22px 0;padding:18px}.social-section{gap:10px}.social-card{padding:16px}}
+@media(max-width:900px){.services-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.social-section{grid-template-columns:1fr}.values-grid{grid-template-columns:1fr}.container{padding:22px}.service-card{min-height:245px;padding:20px}.service-icon{width:72px;height:72px}}
+@media(max-width:560px){.product-story{grid-template-columns:1fr}.donation-details{align-items:flex-start;flex-direction:column}.copy-sbp{width:100%}body{padding:10px}.container{padding:14px;border-radius:18px}.header{align-items:flex-start;gap:6px;margin-bottom:16px;padding-bottom:14px}.logo img{width:clamp(210px,78vw,340px)}.tagline{font-size:.78rem}.services-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:18px 0}.service-card{min-height:190px;padding:14px;border-radius:16px}.service-icon{width:58px;height:58px;margin-bottom:10px;border-radius:12px}.service-title{font-size:1rem;line-height:1.35}.service-desc{font-size:.78rem;line-height:1.4;margin-bottom:12px}.service-btn{min-width:0;width:100%;padding:8px 10px;font-size:.78rem;border-radius:9px}.description{margin:22px 0;padding:18px}.social-section{gap:10px}.social-card{padding:16px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
 </style>
     <link rel="stylesheet" href="/Global-ID/it-global-design.css?v=1">
@@ -75,10 +101,47 @@ footer::before{content:"";display:none}
 <div class="services-grid" id="servicesGrid"></div>
 
 <div class="description">
-<h2>Экосистема IT Global</h2>
-<p>Один Global ID — доступ ко всем сервисам. Банкинг, мессенджер, управление профилем, аркадные игры, музыкальная студия и другие продукты под единой учётной записью.</p>
-<p><strong>Выберите сервис для перехода</strong> — нажмите на карточку или кнопку "Перейти"</p>
+<h2>Цифровая экосистема с единой точкой входа</h2>
+<p>IT Global объединяет самостоятельные цифровые продукты общей инфраструктурой и Global ID. Каждый сервис решает отдельную пользовательскую задачу, а единая идентичность помогает связать опыт между продуктами.</p>
+<p>Мы развиваем экосистему поэтапно: от прикладных сервисов и пользовательских сценариев — к собственной инфраструктуре, масштабированию и устойчивой технической платформе.</p>
+<a class="story-cta" href="#history"><i class="fas fa-compass"></i> История, миссия и ценности IT Global <i class="fas fa-arrow-down"></i></a>
 </div>
+
+<section class="story-section" id="history">
+<div class="section-kicker">О проекте</div>
+<h2>IT Global: люди, технологии, возможности</h2>
+<p class="story-lead">IT Global создаётся как независимая цифровая экосистема, в которой полезные продукты развиваются не по отдельности, а как части единой среды. Наша задача — последовательно превращать инженерные идеи в работающие инструменты: доступные, понятные и взаимосвязанные.</p>
+<div class="values-grid">
+<div class="value-card"><h3>Практическая польза</h3><p>Каждый продукт создаётся вокруг конкретного сценария — общения, идентификации, разработки, творчества или цифровых развлечений.</p></div>
+<div class="value-card"><h3>Единая инфраструктура</h3><p>Global ID формирует общий слой идентичности для сервисов экосистемы и помогает сделать переход между ними последовательным.</p></div>
+<div class="value-card"><h3>Поступательное развитие</h3><p>Мы выбираем поэтапное развитие: проверяем решения на практике, улучшаем продукты и направляем ресурсы на наиболее важные компоненты.</p></div>
+</div>
+<div class="product-story">
+<article><h3>Global ID — основа экосистемы</h3><p>Единая учётная запись и профиль для взаимодействия с продуктами IT Global.</p></article>
+<article><h3>Iceberg — коммуникации</h3><p>Мессенджер для личного общения, групп и сообществ с акцентом на контроль пользовательского опыта.</p></article>
+<article><h3>GloBank — финансовые сценарии</h3><p>Цифровой интерфейс для работы с заявками, договорами и внутренними финансовыми процессами.</p></article>
+<article><h3>GloBIT Arcade — интерактивные продукты</h3><p>Браузерная игровая площадка с коллекцией игр и развитием игровых механик.</p></article>
+<article><h3>GLM Studio — творчество</h3><p>Музыкальная среда для экспериментов со звуком и создания собственных композиций.</p></article>
+<article><h3>Заказ разработки — работа с клиентами</h3><p>Портал для знакомства с направлениями разработки, оценкой задач и отправкой заявок.</p></article>
+</div>
+</section>
+
+<section class="donation-section" id="support">
+<div class="section-kicker">Поддержка проекта</div>
+<h2>Помогите IT Global сделать следующий инфраструктурный шаг</h2>
+<p>Добровольные пожертвования помогут оплатить собственный домен и базовую серверную инфраструктуру. Это позволит подготовить основу для размещения сервисов на адресах вида <strong>itglob.net/iceberg</strong> и дальнейшего развития платформы.</p>
+<div class="donation-goal">
+<span class="goal-chip"><strong>500 ₽</strong> — ориентир для запуска базового сервера</span>
+<span class="goal-chip"><strong>≈ $100</strong> — первоначальная цель на домен и инфраструктуру</span>
+</div>
+<p>Любая сумма добровольна. Поддержка не предоставляет дополнительных прав, функций или преимуществ в сервисах IT Global.</p>
+<div class="donation-details">
+<div><small>Перевод через СБП · Т-Банк</small><strong>Получатель: Новиков Василий Антонович</strong><span class="sbp-number">+7 995 009-19-35</span></div>
+<button class="copy-sbp" id="copySbp" type="button"><i class="fas fa-copy"></i> Скопировать номер для СБП</button>
+</div>
+<div class="copy-status" id="copyStatus" aria-live="polite"></div>
+<p class="donation-note">После копирования откройте приложение своего банка → переводы через СБП → вставьте номер, выберите Т‑Банк и проверьте имя получателя перед подтверждением. Не отправляйте перевод, если данные получателя не совпадают.</p>
+</section>
 
 <footer>
 <div class="social-section">
@@ -241,6 +304,16 @@ createServices();
 
 document.getElementById('mobileMenuBtn').addEventListener('click', () => {
 document.querySelector('.services-grid').scrollIntoView({ behavior: 'smooth' });
+});
+document.getElementById('copySbp').addEventListener('click', async () => {
+const phone = '+79950091935';
+const status = document.getElementById('copyStatus');
+try {
+await navigator.clipboard.writeText(phone);
+status.textContent = 'Номер скопирован. Вставьте его в переводе через СБП и проверьте получателя.';
+} catch (error) {
+status.textContent = 'Не удалось скопировать автоматически. Номер для СБП: ' + phone;
+}
 });
 
 // Logo is now a static brand mark.
